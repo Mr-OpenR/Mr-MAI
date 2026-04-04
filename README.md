@@ -100,10 +100,10 @@ python -m pip install --upgrade pip setuptools wheel^
 rem ------------------------------------------------------------^
 rem 4️⃣ Clone three upstream repos (skip if already present) ^
 rem ------------------------------------------------------------^
-if not exist ..\\openclaw ( git clone https://github.com/openclaw/openclaw.git ..\\openclaw )^
-if not exist ..\\opencode ( git clone https://github.com/opencode/opencode.git ..\\opencode )^
-if not exist ..\\paperclip ( git clone https://github.com/paperclip-ai/paperclip.git ..\\paperclip )^
-if not exist ..\\llama.cpp ( git clone https://github.com/ggerganov/llama.cpp.git ..\\llama.cpp )^
+if not exist ..\\openclaw ( https://github.com/openclaw/openclaw )^
+if not exist ..\\opencode ( https://github.com/anomalyco/opencode )^
+if not exist ..\\paperclip ( https://github.com/paperclipai/paperclip )^
+if not exist ..\\llama.cpp ( https://github.com/ggml-org/llama.cpp )^
 ^
 rem ------------------------------------------------------------^
 rem 5️⃣ Build llama‑server (Release) ^
