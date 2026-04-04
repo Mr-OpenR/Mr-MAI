@@ -1,0 +1,16 @@
+# Python / virtual-env stuff
+__pycache__/
+*.py[cod]
+venv/
+.env
+env/
+models/*.gguf
+models/*.bin
+llama.cpp/build/
+llama.cpp/**/*.exe
+llama.cpp/**/*.dll
+llama.cpp/**/*.so
+llama.cpp/**/*.dylib
+*.log
+*.tmp
+*.pid
